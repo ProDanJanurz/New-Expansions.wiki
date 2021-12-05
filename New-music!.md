@@ -1,5 +1,5 @@
 ## Channel:
-All of our music can be found on you channel! This is the link:
+All of our music can be found on our channel! This is the link:
 https://www.youtube.com/channel/UCFzgQ8YBnYsjDpxPyx8pZ-g
 
 ## Music discs:
