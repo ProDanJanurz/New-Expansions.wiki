@@ -1,5 +1,5 @@
 ## The Statue
-Jus a mysterious Statue here, nothing to worry about. It is a very rare loot that can be found only in treasure bastions in treasure chest/chests depending on luck generation.
+Jus a mysterious Statue here, nothing to worry about. It is a very rare loot that can be found only in treasure bastions in treasure chest/chests depending on luck with generation.
 
 | Texture | Description |
 | ---- | ---- | 
