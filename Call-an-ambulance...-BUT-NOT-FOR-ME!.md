@@ -1,5 +1,5 @@
 ## Treating system
-**New Expansions** provides a few medical items. They can be crafted in normal Crafting Table. We think they are not too over powered, but also not too weak to not use them. They are instant on use so they are on cooldowns.  
+**New Expansions** provides a few medical items. They can be crafted in normal Crafting Table. We think they are not too over powered, but also not too weak to not use them. They are instant on use so they are on cooldowns. They can't be used while on full health to prevent accidental use.
 
 ## List of items
 | Item name | Item texture |Description |
