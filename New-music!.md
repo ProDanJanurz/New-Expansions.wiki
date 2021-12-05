@@ -1,7 +1,7 @@
 ## Music discs:
 We have added 3 new music discs, fully obtainable in survival mode. The tracks are quite simple but honestly we think they will catch your hearts. Thanks to Pradawny's talent, we were able to adorn **New Expansions** with marvellous music listed below.
 
-All of our music zan be found here!
+All of our music can be found on you chanel! this is the link:
 https://www.youtube.com/channel/UCFzgQ8YBnYsjDpxPyx8pZ-g
 
 #### List of discs:
