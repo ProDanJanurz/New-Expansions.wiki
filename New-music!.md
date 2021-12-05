@@ -1,4 +1,4 @@
-##Channel:
+## Channel:
 All of our music can be found on you channel! This is the link:
 https://www.youtube.com/channel/UCFzgQ8YBnYsjDpxPyx8pZ-g
 
