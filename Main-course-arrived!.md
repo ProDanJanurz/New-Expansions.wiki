@@ -22,6 +22,6 @@ We have decided that current way of obtaining food is kind of boring. So, we cha
 | ***Milk Ice-Cream*** | <img src="https://github.com/stylGotycki/New-Expansions-Wiki/blob/master/wiki_textures/dishes/milk_icecream_256.png?raw=true" alt="Supplies" height="128" width="128"> | Hunger points: 4<br>Saturation: 6<br> Speed: 60s<br> Fire Resistance: 60s |
 
 ## The Bug
-| Name | Texture | ? |
+| Name | Texture | Description |
 | --- | --- | --- | 
 | ***Bug*** | <img src="https://github.com/stylGotycki/New-Expansions-Wiki/blob/master/wiki_textures/dishes/bug_256.png?raw=true" alt="Supplies" height="128" width="128">  | Hunger points: 2<br>Saturation: 3.6 Nausea: 20s | 
