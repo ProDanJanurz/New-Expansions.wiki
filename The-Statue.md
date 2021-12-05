@@ -1,7 +1,7 @@
 ## The Statue
 Jus a mysterious Statue here, nothing to worry about. It is a very rare loot that can be found only in treasure bastions in treasure chest/chests depending on luck with generation.
 
-Known issue - blockEntity doesn't update after closing and opening minecraft again. For now you need to destroy and place the block again.
+Known issue - blockEntity doesn't update after closing and opening minecraft again(why idk). For now you need to destroy and place the block again.
 
 | Texture | Description |
 | ---- | ---- | 
