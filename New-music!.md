@@ -1,6 +1,5 @@
 ## Channel:
-All of our music can be found on our channel! This is the link:
-[channel!](https://www.youtube.com/channel/UCFzgQ8YBnYsjDpxPyx8pZ-g)
+All of our music can be found on our [channel!](https://www.youtube.com/channel/UCFzgQ8YBnYsjDpxPyx8pZ-g)
 
 ## Music discs:
 We have added 3 new music discs, fully obtainable in survival mode. The tracks are quite simple but honestly we think they will catch your hearts. Thanks to Pradawny's talent, we were able to adorn **New Expansions** with marvellous music listed below.
